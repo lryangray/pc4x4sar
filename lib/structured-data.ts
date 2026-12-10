@@ -1,4 +1,4 @@
-import { faqs } from '@/lib/data/content'
+import { donation, faqs } from '@/lib/data/content'
 import { SITE_NAME, SITE_URL } from '@/lib/site'
 
 const ORGANIZATION_ID = `${SITE_URL}/#organization`
@@ -367,7 +367,7 @@ export const donateActionSchema = {
   recipient: { '@id': ORGANIZATION_ID },
   target: {
     '@type': 'EntryPoint',
-    urlTemplate: `${SITE_URL}/contact?subject=donation`,
+    urlTemplate: donation.url,
     actionPlatform: [
       'https://schema.org/DesktopWebPlatform',
       'https://schema.org/MobileWebPlatform',
