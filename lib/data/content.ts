@@ -1,3 +1,8 @@
+export const donation = {
+  label: 'Donate',
+  url: 'https://givebutter.com/R7uM5n',
+}
+
 export const safetyTips = [
   {
     title: 'Tell Someone Your Plans',

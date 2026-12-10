@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import { donation } from '@/lib/data/content'
 import Image from 'next/image'
 import Link from 'next/link'
 import { handleScrollClick } from '@/lib/scroll'
@@ -76,6 +77,9 @@ export default function Hero() {
             <Link href={SAFETY_LIBRARY_PATH} className="btn-secondary text-lg">
               Free Safety Guides
             </Link>
+            <a href={donation.url} className="btn-secondary text-lg">
+              {donation.label}
+            </a>
           </div>
         </div>
       </div>
